@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./novamind-logo.webp" alt="NovaMind AI — Built By Aamir" width="850" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Aamir Imran</h1>
 
 <h3 align="center">AWS Generative &amp; Agentic AI Engineer | AI Harness Engineering | MLOps | DevOps</h3>
@@ -21,7 +25,7 @@ I'm an **AWS Generative & Agentic AI Engineer** focused on turning AI concepts i
 
 I build systems that connect foundation models with tools, enterprise data, application workflows and cloud infrastructure. My portfolio spans managed AI harnesses, multi-agent orchestration, retrieval-augmented generation, intelligent document processing, autonomous analytics and multimodal AI applications.
 
-**My engineering focus:** reliable agent execution, secure tool access, grounded responses, efficient context management, observable workflows and cost-aware deployment.
+**🎯 My engineering focus:** reliable agent execution, secure tool access, grounded responses, efficient context management, observable workflows and cost-aware deployment.
 
 ## 🧭 My Engineering Journey
 
@@ -60,14 +64,14 @@ My selected AWS and AI engineering portfolio, starting with my six pinned reposi
 
 An AWS-native commerce agent platform using Amazon Bedrock AgentCore Managed Harness and Shopify. The project explores how the execution harness, tool interfaces and application controls work together to support secure, context-aware commerce assistance.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Managed agent execution with lifecycle hooks, session continuity and bounded context.
-- MCP tools through AgentCore Gateway for Shopify commerce workflows.
-- Multi-user authentication, application-level authorization and order assistance.
-- Agent observability, usage analysis and token-efficient tool design.
+- ⚙️ Managed agent execution with lifecycle hooks, session continuity and bounded context.
+- 🔗 MCP tools through AgentCore Gateway for Shopify commerce workflows.
+- 🔐 Multi-user authentication, application-level authorization and order assistance.
+- 📊 Agent observability, usage analysis and token-efficient tool design.
 
-**Stack:** `Bedrock` · `AgentCore Harness` · `Nova 2 Lite` · `MCP` · `AgentCore Gateway` · `Shopify` · `Python` · `React` · `TypeScript` · `Cognito` · `Lambda` · `API Gateway` · `CloudFormation`
+**🛠️ Stack:** `Bedrock` · `AgentCore Harness` · `Nova 2 Lite` · `MCP` · `AgentCore Gateway` · `Shopify` · `Python` · `React` · `TypeScript` · `Cognito` · `Lambda` · `API Gateway` · `CloudFormation`
 
 🔗 [**Use-Case-31--NovaMind-AWS-Agentic-Commerce-Harness**](https://github.com/aamir490/Use-Case-31--NovaMind-AWS-Agentic-Commerce-Harness)
 
@@ -77,14 +81,14 @@ An AWS-native commerce agent platform using Amazon Bedrock AgentCore Managed Har
 
 An AI-assisted analytics workspace that connects natural-language requests with dataset profiling, analytical tools and interactive charts.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Dataset ingestion, profiling and evidence-backed analytical responses.
-- Strands-based agent execution and MCP analytical tools.
-- Interactive visualization studio and browser-based dashboard creation.
-- Secure multi-user workflows and cloud-hosted application delivery.
+- 📂 Dataset ingestion, profiling and evidence-backed analytical responses.
+- 🤖 Strands-based agent execution and MCP analytical tools.
+- 📈 Interactive visualization studio and browser-based dashboard creation.
+- 🔐 Secure multi-user workflows and cloud-hosted application delivery.
 
-**Stack:** `Bedrock` · `AgentCore Runtime` · `Strands Agents SDK` · `MCP` · `Python` · `React` · `TypeScript` · `Apache ECharts` · `Cognito` · `DynamoDB` · `S3` · `CloudFront`
+**🛠️ Stack:** `Bedrock` · `AgentCore Runtime` · `Strands Agents SDK` · `MCP` · `Python` · `React` · `TypeScript` · `Apache ECharts` · `Cognito` · `DynamoDB` · `S3` · `CloudFront`
 
 🔗 [**Use-Case-30--NovaMind-AWS-Agentic-Data-Analyst**](https://github.com/aamir490/Use-Case-30--NovaMind-AWS-Agentic-Data-Analyst)
 
@@ -94,14 +98,14 @@ An AI-assisted analytics workspace that connects natural-language requests with 
 
 A cloud-native creative workspace that combines AWS application infrastructure with Cloudflare Workers AI for image generation and prompt-guided editing.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Text-to-image generation using FLUX.1 Schnell.
-- Prompt-guided image editing using FLUX.2 Klein 4B.
-- Private image galleries, authenticated access and usage tracking.
-- Serverless processing with queue-based workflows and cost controls.
+- 🖼️ Text-to-image generation using FLUX.1 Schnell.
+- 🎨 Prompt-guided image editing using FLUX.2 Klein 4B.
+- 🔐 Private image galleries, authenticated access and usage tracking.
+- ⚡ Serverless processing with queue-based workflows and cost controls.
 
-**Stack:** `Python` · `React` · `TypeScript` · `Cloudflare Workers AI` · `FLUX` · `Lambda` · `API Gateway` · `SQS` · `Cognito` · `S3` · `DynamoDB` · `CloudFront` · `AWS CDK`
+**🛠️ Stack:** `Python` · `React` · `TypeScript` · `Cloudflare Workers AI` · `FLUX` · `Lambda` · `API Gateway` · `SQS` · `Cognito` · `S3` · `DynamoDB` · `CloudFront` · `AWS CDK`
 
 🔗 [**Use-Case-29--NovaMind-AWS-GenAI-Creative-Studio**](https://github.com/aamir490/Use-Case-29--NovaMind-AWS-GenAI-Creative-Studio)
 
@@ -111,14 +115,14 @@ A cloud-native creative workspace that combines AWS application infrastructure w
 
 An agent-based retail business intelligence application for exploring sales, inventory and operational data through conversational interfaces.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Sales analytics and inventory intelligence through natural-language queries.
-- Strands agents with MCP tool integration and personalized memory.
-- Multi-shop role-based access and human approval for transaction workflows.
-- AgentCore-hosted execution and event-driven backend architecture.
+- 📊 Sales analytics and inventory intelligence through natural-language queries.
+- 🧠 Strands agents with MCP tool integration and personalized memory.
+- 🔐 Multi-shop role-based access and human approval for transaction workflows.
+- ☁️ AgentCore-hosted execution and event-driven backend architecture.
 
-**Stack:** `Bedrock` · `Nova 2 Lite` · `AgentCore Runtime` · `Strands Agents SDK` · `MCP` · `Python` · `AWS Serverless`
+**🛠️ Stack:** `Bedrock` · `Nova 2 Lite` · `AgentCore Runtime` · `Strands Agents SDK` · `MCP` · `Python` · `AWS Serverless`
 
 🔗 [**Use-Case-28--NovaMind-AWS-Agentic-Retail-AI**](https://github.com/aamir490/Use-Case-28--NovaMind-AWS-Agentic-Retail-AI)
 
@@ -128,14 +132,14 @@ An agent-based retail business intelligence application for exploring sales, inv
 
 An event-driven invoice processing application that combines AI-assisted document understanding with rule-based financial validation and risk assessment.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Intelligent OCR and automated invoice processing.
-- GST reconciliation, multi-currency analytics and deterministic risk scoring.
-- Anomaly detection, AI-assisted financial exploration and risk alerts.
-- Authenticated React dashboard and serverless backend workflows.
+- 📄 Intelligent OCR and automated invoice processing.
+- 🧮 GST reconciliation, multi-currency analytics and deterministic risk scoring.
+- 🚨 Anomaly detection, AI-assisted financial exploration and risk alerts.
+- 📊 Authenticated React dashboard and serverless backend workflows.
 
-**Stack:** `Amazon Bedrock` · `Amazon Nova` · `Lambda` · `Step Functions` · `DynamoDB` · `Cognito` · `React` · `Python` · `AWS CDK`
+**🛠️ Stack:** `Amazon Bedrock` · `Amazon Nova` · `Lambda` · `Step Functions` · `DynamoDB` · `Cognito` · `React` · `Python` · `AWS CDK`
 
 🔗 [**Use-Case-27-NovaMind-AI-AWS-Invoice-Processing-and-Risk-Analytics**](https://github.com/aamir490/Use-Case-27-NovaMind-AI-AWS-Invoice-Processing-and-Risk-Analytics)
 
@@ -145,14 +149,14 @@ An event-driven invoice processing application that combines AI-assisted documen
 
 A research assistant that uses an agent-driven retrieval workflow to investigate documents and return answers supported by retrieved evidence.
 
-**Key capabilities**
+**✨ Key capabilities**
 
-- Autonomous document research and retrieval-augmented generation.
-- Semantic search backed by Amazon S3 Vectors and Bedrock Knowledge Bases.
-- Evidence-based responses with citations.
-- Role-based authentication and GenAI observability.
+- 🔬 Autonomous document research and retrieval-augmented generation.
+- 🔎 Semantic search backed by Amazon S3 Vectors and Bedrock Knowledge Bases.
+- 📚 Evidence-based responses with citations.
+- 🔐 Role-based authentication and GenAI observability.
 
-**Stack:** `Amazon Bedrock` · `Nova 2 Lite` · `AgentCore Runtime` · `Strands Agents SDK` · `Bedrock Knowledge Bases` · `S3 Vectors` · `Python` · `Cognito` · `DynamoDB`
+**🛠️ Stack:** `Amazon Bedrock` · `Nova 2 Lite` · `AgentCore Runtime` · `Strands Agents SDK` · `Bedrock Knowledge Bases` · `S3 Vectors` · `Python` · `Cognito` · `DynamoDB`
 
 🔗 [**Use-Case-26-NovaMind-AI-Autonomous-Research-Investigator**](https://github.com/aamir490/Use-Case-26-NovaMind-AI-Autonomous-Research-Investigator)
 
@@ -181,7 +185,7 @@ After   █       1
 
 The numbers are a reported project example, not a controlled benchmark, guaranteed savings figure or cost estimate. See the [project's performance case study and limitations](https://github.com/aamir490/Use-Case-31--NovaMind-AWS-Agentic-Commerce-Harness#performance-case-study).
 
-**Engineering takeaway:** Agent quality depends on the model and the surrounding execution system — context, tool contracts, security boundaries and observability all matter.
+**💡 Engineering takeaway:** Agent quality depends on the model and the surrounding execution system — context, tool contracts, security boundaries and observability all matter.
 
 ---
 
@@ -193,11 +197,11 @@ The numbers are a reported project example, not a controlled benchmark, guarante
 
 A full-stack workspace bringing together eight specialized AI agents across five backend services. Features include chat, coding, web search, image understanding and generation, PDF RAG, document generation, authentication, conversation history and credit-based billing.
 
-**Architecture:** ECS Fargate microservices, ECR container images, Application Load Balancer, Redis/ElastiCache, MongoDB Atlas, Qdrant, Secrets Manager, Cloud Map and S3/CloudFront frontend delivery.
+**🏗️ Architecture:** ECS Fargate microservices, ECR container images, Application Load Balancer, Redis/ElastiCache, MongoDB Atlas, Qdrant, Secrets Manager, Cloud Map and S3/CloudFront frontend delivery.
 
-**CI/CD:** GitHub Actions → Docker build → ECR → ECS deployment → frontend build → S3 → CloudFront.
+**🔄 CI/CD:** GitHub Actions → Docker build → ECR → ECS deployment → frontend build → S3 → CloudFront.
 
-**Stack:** `LangGraph` · `React` · `Node.js` · `Express` · `MongoDB` · `Redis` · `Qdrant` · `Docker` · `ECS Fargate` · `GitHub Actions`
+**🛠️ Stack:** `LangGraph` · `React` · `Node.js` · `Express` · `MongoDB` · `Redis` · `Qdrant` · `Docker` · `ECS Fargate` · `GitHub Actions`
 
 🔗 [**Use-Case-24-NovaMind-AI-LangGraph-Multi-Agent-AWS-Platform**](https://github.com/aamir490/Use-Case-24-NovaMind-AI-LangGraph-Multi-Agent-AWS-Platform)
 
@@ -207,9 +211,9 @@ A full-stack workspace bringing together eight specialized AI agents across five
 
 A serverless invoice application for OCR, structured extraction, anomaly detection, risk scores and financial dashboards. Includes Cognito authentication and high-risk invoice notifications.
 
-**Architecture:** S3 → SQS → Lambda → Step Functions → Textract → Bedrock → DynamoDB, with API Gateway and CloudFront application delivery.
+**🏗️ Architecture:** S3 → SQS → Lambda → Step Functions → Textract → Bedrock → DynamoDB, with API Gateway and CloudFront application delivery.
 
-**Stack:** `Python` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Zustand` · `React Query` · `AWS CDK` · `GitHub Actions` · `OIDC` · `CloudWatch` · `X-Ray`
+**🛠️ Stack:** `Python` · `React` · `TypeScript` · `Vite` · `Tailwind CSS` · `Zustand` · `React Query` · `AWS CDK` · `GitHub Actions` · `OIDC` · `CloudWatch` · `X-Ray`
 
 🔗 [**Use-Case-14-NovaMind-AI-Invoice-Intelligence-Platform-AWS-CloudFront**](https://github.com/aamir490/Use-Case-14-NovaMind-AI-Invoice-Intelligence-Platform-AWS-CloudFront)
 
@@ -219,9 +223,9 @@ A serverless invoice application for OCR, structured extraction, anomaly detecti
 
 A real-time streaming application processing movie-review and financial-commentary streams, enriching records with model-based sentiment classification and presenting trends through Streamlit dashboards.
 
-**Architecture:** EC2 → Kinesis → Amazon Managed Service for Apache Flink → Bedrock / Nova Lite → CloudWatch → Lambda → OpenSearch Serverless → Streamlit.
+**🏗️ Architecture:** EC2 → Kinesis → Amazon Managed Service for Apache Flink → Bedrock / Nova Lite → CloudWatch → Lambda → OpenSearch Serverless → Streamlit.
 
-**Stack:** `Python` · `Apache Flink` · `Streamlit` · `boto3` · `Kinesis` · `OpenSearch Serverless` · `CloudFormation` · `IAM` · `SSM` · `SNS` · `VPC`
+**🛠️ Stack:** `Python` · `Apache Flink` · `Streamlit` · `boto3` · `Kinesis` · `OpenSearch Serverless` · `CloudFormation` · `IAM` · `SSM` · `SNS` · `VPC`
 
 🔗 [**Use--Case--17--NovaMind-Real-Time-AI-Sentiment-Analytics-CloudFormation**](https://github.com/aamir490/Use--Case--17--NovaMind-Real-Time-AI-Sentiment-Analytics-CloudFormation)
 
@@ -256,12 +260,12 @@ A real-time streaming application processing movie-review and financial-commenta
 
 ## 🔍 How I Approach AI Engineering
 
-- **Architecture first:** understand business requirements, service boundaries, data flow and model/tool responsibilities.
-- **Secure by design:** use scoped permissions, authenticated APIs, protected data and explicit authorization for sensitive actions.
-- **Reliable execution:** design clear tool contracts, bounded workflows, actionable error handling and validation checks.
-- **Evidence over assumptions:** test application behavior, inspect logs and document known limitations.
-- **Cost-aware delivery:** monitor usage, reduce unnecessary context, review cloud costs and clean up unused infrastructure.
-- **Repeatable deployments:** use infrastructure as code, versioned artifacts and deployment documentation.
+- **🏗️ Architecture first:** understand business requirements, service boundaries, data flow and model/tool responsibilities.
+- **🔐 Secure by design:** use scoped permissions, authenticated APIs, protected data and explicit authorization for sensitive actions.
+- **⚙️ Reliable execution:** design clear tool contracts, bounded workflows, actionable error handling and validation checks.
+- **🔎 Evidence over assumptions:** test application behavior, inspect logs and document known limitations.
+- **💰 Cost-aware delivery:** monitor usage, reduce unnecessary context, review cloud costs and clean up unused infrastructure.
+- **🔄 Repeatable deployments:** use infrastructure as code, versioned artifacts and deployment documentation.
 
 ## 📚 Currently Exploring
 
@@ -301,5 +305,5 @@ I'm interested in connecting with engineers, teams and recruiters working on **A
 
 <p align="center">
   <strong>Build intelligent systems. Engineer reliable execution. Deploy with confidence.</strong><br/>
-  <sub>Built by Aamir • Learning continuously • Engineering with purpose</sub>
+  <sub>NovaMind AI • Built by Aamir • Learning continuously • Engineering with purpose</sub>
 </p>
